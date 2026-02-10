@@ -1,0 +1,14 @@
+# Security
+.env
+*.pem
+*.key
+secrets.txt
+
+# Local configurations
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# OS files
+.DS_Store
+Thumbs.db
